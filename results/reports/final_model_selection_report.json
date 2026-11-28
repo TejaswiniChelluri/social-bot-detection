@@ -1,0 +1,31 @@
+{
+    "project": "Resource-Efficient Social Bot Detection",
+    "dataset": "Cresci-2015",
+    "selected_model": "XGBoost without Background Image",
+    "model_type": "XGBoost",
+    "removed_feature": "profile__profile_use_background_image",
+    "total_accounts": 5301,
+    "original_feature_count": 431,
+    "selected_feature_count": 430,
+    "random_split": {
+        "accuracy": 0.9925,
+        "precision": 0.9955,
+        "recall": 0.9925,
+        "f1_score": 0.994,
+        "roc_auc": 0.9997,
+        "pr_auc": 0.9998
+    },
+    "cross_group": {
+        "average_group_class_accuracy": 0.9617,
+        "twt_correct": 739,
+        "twt_total": 845,
+        "twt_group_class_accuracy": 0.874556
+    },
+    "selection_reason": "The selected configuration maintained strong random-split performance and achieved the best average group-class accuracy among the four tested configurations. It also improved TWT bot detection compared with the original XGBoost model.",
+    "limitations": [
+        "Cresci-2015 groups have labels fixed by group.",
+        "Cross-group scores are single-class group-class accuracies.",
+        "Results do not establish generalization to unseen datasets.",
+        "The final model was refitted on all available accounts for future prediction and demonstration."
+    ]
+}
