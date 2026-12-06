@@ -24,7 +24,15 @@ The selected final model is an XGBoost classifier.
 - Compare Random Forest and XGBoost classifiers.
 - Evaluate performance using classification metrics and ablation experiments.
 - Provide a reusable prediction pipeline.
+## 🌐 Live Demo
 
+Explore the interactive Social Bot Detection dashboard:
+
+**[Launch Social Bot Detection App](https://social-bot-detection-teju.streamlit.app/)**
+
+The application provides an interactive interface for exploring
+the dataset, analyzing features, viewing model performance,
+and detecting social bots.
 ## 3. Dataset
 
 **Dataset:** Cresci-2015 (The Fake Project)
