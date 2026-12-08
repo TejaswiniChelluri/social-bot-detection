@@ -33,6 +33,7 @@ Explore the interactive Social Bot Detection dashboard:
 The application provides an interactive interface for exploring
 the dataset, analyzing features, viewing model performance,
 and detecting social bots.
+Note: Free-tier hosting may put applications to sleep after inactivity. Please allow some time for the initial startup.
 ## 3. Dataset
 
 **Dataset:** Cresci-2015 (The Fake Project)
